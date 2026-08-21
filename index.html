@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AS IS Café — coffee, food and good company in Vepery, Chennai.">
+  <title>AS IS Café — Be You. We'll Brew.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--espresso:#17120e;--coffee:#2a1c13;--cream:#f5f0e8;--paper:#fbf9f4;--gold:#c9974b;--muted:#756c63;--line:#ded5c8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--espresso);font-family:"DM Sans",sans-serif}
+    a{text-decoration:none;color:inherit}.container{width:min(1180px,92%);margin:auto}
+    .nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:18px 0;transition:.35s}.nav.scrolled{background:rgba(23,18,14,.92);backdrop-filter:blur(14px);padding:12px 0;box-shadow:0 10px 30px #0002}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between}.logo{font-family:"Playfair Display";color:#fff;font-size:24px;line-height:.8;letter-spacing:4px}.logo span{display:block;font-family:"DM Sans";font-size:10px;letter-spacing:6px;text-align:center;margin-top:7px;color:#e8c27d}
+    .links{display:flex;gap:28px;color:#eee;font-size:13px;font-weight:600}.links a{position:relative}.links a:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:var(--gold);transition:.3s}.links a:hover:after{width:100%}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:999px;background:var(--gold);color:#1d150e;font-weight:700;font-size:12px;letter-spacing:.4px;transition:.25s;border:1px solid transparent}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 25px #c9974b44}.btn.outline{background:transparent;border-color:#b9925c;color:#fff}.btn.dark{background:var(--espresso);color:#fff}
+    .hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;color:#fff;background:linear-gradient(90deg,#100c09 10%,#100c09cc 48%,#100c0950),url("https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=2200&q=85") center/cover}
+    .hero:after{content:"";position:absolute;inset:auto -10% -220px;height:420px;background:radial-gradient(ellipse,#c9974b22,transparent 65%);pointer-events:none}
+    .hero-content{position:relative;z-index:2;padding-top:70px;max-width:760px}.eyebrow{text-transform:uppercase;letter-spacing:4px;color:#d7aa64;font-weight:700;font-size:12px;margin-bottom:18px}.hero h1{font-family:"Playfair Display";font-size:clamp(58px,8vw,104px);line-height:.92;margin:0 0 25px;font-weight:600}.hero h1 em{font-style:normal;color:#d9aa63}.hero p{max-width:570px;color:#eee;line-height:1.8;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .rating-card{position:absolute;z-index:3;right:6%;bottom:65px;width:310px;background:#21170fe8;border:1px solid #c9974b55;backdrop-filter:blur(16px);padding:24px;border-radius:24px;box-shadow:0 25px 60px #0007}.rating-top{display:flex;justify-content:space-between;gap:18px}.rating{font-size:31px;font-weight:700}.stars{color:#e7b25e;letter-spacing:2px}.small{font-size:11px;color:#c9c0b6}.info{border-top:1px solid #ffffff1c;margin-top:18px;padding-top:18px;display:grid;gap:12px;color:#eee;font-size:13px;line-height:1.45}
+    section{padding:105px 0}.story{background:var(--cream)}.story-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:center}.kicker{text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700;color:#8e6b3f}.section-title{font:600 clamp(40px,5vw,62px)/1.02 "Playfair Display";margin:14px 0 25px}.section-title em{color:#a37b43;font-style:normal}.story p{color:var(--muted);line-height:1.8;max-width:520px}.story-img{height:480px;border-radius:28px;background:url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=85") center/cover;position:relative;box-shadow:0 30px 70px #4a321c20}.floating{position:absolute;bottom:25px;left:-25px;background:#25301f;color:#fff;padding:22px 24px;border-radius:20px;box-shadow:0 20px 40px #0003}.floating strong{display:block;color:#e7b25e;margin-bottom:5px}
+    .menu-head{text-align:center;margin-bottom:45px}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.dish{position:relative;height:360px;border-radius:22px;overflow:hidden;color:#fff;background:#302018}.dish:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,#0e0907dc)}.dish-img{position:absolute;inset:0;background:center/cover;transition:.5s}.dish:hover .dish-img{transform:scale(1.08)}.dish-content{position:absolute;bottom:0;left:0;right:0;padding:22px}.dish h3{margin:0 0 5px;font:600 25px "Playfair Display"}.dish p{margin:0;color:#ddd;font-size:13px}.price{display:inline-block;margin-top:13px;color:#e7b25e;font-weight:700}
+    .reviews{background:var(--espresso);color:#fff}.review-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px}.review-head .section-title{margin-bottom:0}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{padding:28px;border:1px solid #ffffff1b;border-radius:20px;background:#ffffff06}.review .stars{margin-bottom:18px}.review p{color:#d8d1ca;line-height:1.7;font-size:14px}.review b{font-size:12px}
+    .cta{background:linear-gradient(100deg,#d0a25d,#a97635);color:#20150b;text-align:center}.cta h2{font:600 clamp(40px,5vw,66px) "Playfair Display";margin:0 0 16px}.cta p{max-width:620px;margin:0 auto 28px;line-height:1.7}
+    footer{background:#100c09;color:#eee;padding:70px 0 25px}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:40px}.footer-title{font-weight:700;margin-bottom:18px;color:#fff}.footer p,.footer a{color:#aaa;font-size:13px;line-height:1.8}.footer a:hover{color:#e5b66e}.footer-bottom{border-top:1px solid #ffffff18;margin-top:45px;padding-top:20px;color:#777;font-size:11px;display:flex;justify-content:space-between}
+    .reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+    .mobile{display:none}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#20160f;color:#fff;padding:13px 18px;border-radius:999px;font-size:12px;opacity:0;pointer-events:none;transition:.3s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:850px){.links,.nav>.container>.btn{display:none}.mobile{display:block;color:#fff;border:1px solid #ffffff55;background:#ffffff10;border-radius:10px;padding:8px 11px}.hero{min-height:850px}.hero-content{padding-top:100px}.rating-card{position:relative;right:auto;bottom:auto;margin:35px 0 0;width:min(100%,390px)}.story-grid{grid-template-columns:1fr;gap:40px}.story-img{height:380px}.menu-grid{grid-template-columns:repeat(2,1fr)}.review-grid{grid-template-columns:1fr}.review-head{display:block}.footer-grid{grid-template-columns:1fr 1fr}.footer-bottom{display:block;line-height:1.8}}
+    @media(max-width:520px){section{padding:75px 0}.hero h1{font-size:58px}.menu-grid{grid-template-columns:1fr}.dish{height:330px}.footer-grid{grid-template-columns:1fr}.story-img{height:320px}.floating{left:12px}}
+  </style>
+</head>
+<body>
+<header class="nav" id="nav"><div class="container nav-inner">
+  <a class="logo" href="#">AS IS<span>CAFÉ</span></a>
+  <nav class="links"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#menu">MENU</a><a href="#reviews">REVIEWS</a><a href="#contact">CONTACT</a></nav>
+  <a class="btn" href="#reserve">RESERVE A TABLE</a><button class="mobile" id="mobileBtn">☰</button>
+</div></header>
+
+<main id="home">
+<section class="hero">
+  <div class="container hero-content reveal">
+    <div class="eyebrow">Be you. We'll brew.</div>
+    <h1>Welcome to<br><em>AS IS</em> Café</h1>
+    <p>A cozy coffee & dining space in Vepery, Chennai — built around a simple idea: a place where you don't have to perform. Slow down, connect, and show up exactly as you are.</p>
+    <div class="actions"><a class="btn" href="#menu">EXPLORE MENU ☕</a><a class="btn outline" href="#reserve">RESERVE A TABLE →</a></div>
+    <div class="rating-card">
+      <div class="rating-top"><div><div class="rating">4.9 <span class="stars">★★★★★</span></div><div class="small">29 Google reviews</div></div><div><div class="rating">₹200–400</div><div class="small">Price range</div></div></div>
+      <div class="info"><div>◷ Open daily · 10 AM — 10 PM</div><div>⌖ YMCA Building, 6, Ritherdon Rd, Vepery, Chennai 600007</div><div>☎ 073051 23405</div></div>
+      <a class="btn" style="width:100%;justify-content:center;margin-top:18px" href="https://www.google.com/maps/search/?api=1&query=As+Is+Cafe+Vepery+Chennai" target="_blank">GET DIRECTIONS</a>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="about"><div class="container story-grid">
+  <div class="reveal"><div class="kicker">Our story</div><h2 class="section-title">As Is, <em>Exactly</em><br>How It Should Be.</h2><p>AS IS Café is a coffee and dining space in Vepery, Chennai, built around a simple idea: a place where you don't have to perform.</p><p>Come for the coffee, stay for the food, conversations and comfortable corners. No pressure. Just good moments, as they are.</p><a class="btn dark" href="#contact">KNOW MORE ABOUT US</a></div>
+  <div class="story-img reveal"><div class="floating"><strong>GOOD COFFEE</strong>Great food<br>Real connections</div></div>
+</div></section>
+
+<section id="menu"><div class="container">
+  <div class="menu-head reveal"><div class="kicker">A taste of AS IS</div><h2 class="section-title">Made for slow<br><em>moments.</em></h2></div>
+  <div class="menu-grid">
+    <article class="dish reveal"><div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=900&q=85')"></div><div class="dish-content"><h3>Classic Latte</h3><p>Silky, balanced and comforting.</p><span class="price">₹180</span></div></article>
+    <article class="dish reveal"><div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85')"></div><div class="dish-content"><h3>Creamy Pasta</h3><p>Rich, creamy and made to share.</p><span class="price">₹290</span></div></article>
+    <article class="dish reveal"><div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85')"></div><div class="dish-content"><h3>Signature Burger</h3><p>Juicy, loaded and seriously satisfying.</p><span class="price">₹260</span></div></article>
+    <article class="dish reveal"><div class="dish-img" style="background-image:url('https://images.unsplash.com/photo-1606313564200-e75d5e30476d?auto=format&fit=crop&w=900&q=85')"></div><div class="dish-content"><h3>Chocolate Brownie</h3><p>Warm, gooey and deeply chocolatey.</p><span class="price">₹150</span></div></article>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="container">
+  <div class="review-head reveal"><div><div class="kicker">What our guests say</div><h2 class="section-title">Good words.<br><em>Great company.</em></h2></div><a class="btn outline" href="https://www.google.com/search?q=As+Is+Cafe+Vepery+Chennai+reviews" target="_blank">VIEW ALL REVIEWS →</a></div>
+  <div class="review-grid">
+    <article class="review reveal"><div class="stars">★★★★★</div><p>“The food quality was excellent, and the price was budget-friendly.”</p><b>GOOGLE GUEST</b></article>
+    <article class="review reveal"><div class="stars">★★★★★</div><p>“Amazing cafe to visit — affordable, ambience, food, quality. 💯”</p><b>GOOGLE GUEST</b></article>
+    <article class="review reveal"><div class="stars">★★★★★</div><p>“The ambience was great and the staff were very friendly and respectful.”</p><b>GOOGLE GUEST</b></article>
+  </div>
+</div></section>
+
+<section class="cta" id="reserve"><div class="container reveal"><h2>Your table is waiting.</h2><p>Drop in for coffee, a meal, a catch-up, or simply some quiet time. We'd love to have you.</p><a class="btn dark" href="https://www.zomato.com/chennai/as-is-cafe-vepery/book" target="_blank">RESERVE A TABLE →</a></div></section>
+</main>
+
+<footer id="contact"><div class="container">
+  <div class="footer-grid">
+    <div><div class="logo">AS IS<span>CAFÉ</span></div><p>Be you. We'll brew.<br>A space to slow down,<br>connect and be yourself.</p></div>
+    <div><div class="footer-title">QUICK LINKS</div><p><a href="#home">Home</a><br><a href="#about">About Us</a><br><a href="#menu">Menu</a><br><a href="#reserve">Reservations</a><br><a href="#reviews">Reviews</a></p></div>
+    <div><div class="footer-title">HOURS</div><p>Monday — Sunday<br><strong>10:00 AM — 10:00 PM</strong></p><div class="footer-title" style="margin-top:20px">PHONE</div><p><a href="tel:+917305123405">073051 23405</a></p></div>
+    <div><div class="footer-title">VISIT US</div><p>YMCA Building, 6, Ritherdon Rd,<br>Vepery, Purasaiwakkam,<br>Chennai, Tamil Nadu 600007</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=As+Is+Cafe+Vepery+Chennai" target="_blank">GET DIRECTIONS</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 AS IS Café. All rights reserved.</span><span>Designed as a concept website for AS IS Café.</span></div>
+</div></footer>
+<div class="toast" id="toast">Menu preview — full menu can be connected here.</div>
+<script>
+  const nav=document.getElementById('nav');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30));
+  const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+  document.querySelectorAll('a[href="#menu"]').forEach(a=>a.addEventListener('click',()=>{}));
+  document.getElementById('mobileBtn').addEventListener('click',()=>{
+    const links=document.querySelector('.links'); links.style.display=links.style.display==='flex'?'none':'flex';
+    if(links.style.display==='flex'){links.style.position='absolute';links.style.top='65px';links.style.left='4%';links.style.right='4%';links.style.padding='20px';links.style.flexDirection='column';links.style.background='#17120ef5';links.style.borderRadius='18px'}
+  });
+</script>
+</body>
+</html>
